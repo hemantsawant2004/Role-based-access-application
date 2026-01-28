@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                 // modern JS output
+    "module": "CommonJS",               // Node backend module system
+    "moduleResolution": "Node",         // Node module resolution
+    "esModuleInterop": true,            // allows `import cors from "cors"`
+    "strict": true,                     // strict type checking
+    "skipLibCheck": true,               // ignore type check for node_modules
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./dist",                 // compiled JS output
+    "sourceMap": true,
+    "types": ["node"]                   // include Node typings
+  },
+  "include": ["src"]
+}
